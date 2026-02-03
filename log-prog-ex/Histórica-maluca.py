@@ -1,0 +1,15 @@
+print("🚨 Vamos criar uma missão secreta!")
+
+nome = input("Digite um nome: ")
+lugar = input("Digite um lugar: ")
+veiculo = input("Digite um veículo: ")
+objeto = input("Digite um objeto: ")
+verbo = input("Digite um verbo: ")
+numero = input("Digite um número: ")
+emocao = input("Digite uma emoção: ")
+
+print()
+print("O agente", nome, "recebeu uma missão em", lugar + ".")
+print("Ele(a) chegou lá usando um", veiculo, "carregando um", objeto + ".")
+print("De repente, começou a", verbo, "por", numero, "minutos.")
+print("No final da missão, ficou muito", emocao + "!")

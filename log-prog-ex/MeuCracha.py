@@ -1,0 +1,16 @@
+print("🎟️ CRACHÁ TECH")
+
+nome = input("Digite seu nome: ")
+idade = input("Digite sua idade: ")
+linguagem = input("Qual sua linguagem favorita? ")
+emoji = input("Escolha um emoji que te representa: ")
+
+print()
+print("=================================")
+print("      🚀 CRACHÁ DO EVENTO 🚀")
+print("=================================")
+print(f"Nome: {nome}")
+print(f"Idade: {idade}")
+print(f"Linguagem favorita: {linguagem}")
+print(f"Perfil: {emoji}")
+print("=================================")
